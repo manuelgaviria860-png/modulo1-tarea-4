@@ -1,0 +1,9 @@
+Es importante porque las tecnologías abiertas como Node.js permiten que las comunidades y los ciudadanos creen sus propias soluciones tecnológicas sin depender completamente de grandes empresas o de software costoso.
+
+Algunos beneficios son:
+
+Acceso gratuito: cualquier persona puede aprender, usar y modificar la tecnología sin pagar licencias.
+Autonomía tecnológica: las comunidades pueden desarrollar herramientas adaptadas a sus necesidades específicas.
+Colaboración: varias personas pueden trabajar juntas en un mismo proyecto y compartir mejoras.
+Transparencia: al ser tecnologías abiertas, es posible revisar cómo funciona el software.
+Innovación local: facilita la creación de aplicaciones para resolver problemas de la comunidad, como sistemas de información, plataformas educativas o herramientas de participación ciudadana.
